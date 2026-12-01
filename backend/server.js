@@ -9,7 +9,8 @@ const app = express();
 
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://campus-care-two-lilac.vercel.app'
+  'https://campus-care-two-lilac.vercel.app',
+  "https://campus-care-abc-e9ab.vercel.app"
 ];
 
 app.use(cors({
